@@ -1,8 +1,109 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Study of HTTP and ASP.NET Core</title>
+
+    <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+                margin: 0;
+                padding: 0;
+            }
+
+            .container {
+                width: 70%;
+                margin: 80px auto;
+                background: white;
+                padding: 40px;
+                border-radius: 10px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            }
+
+            h1 {
+                color: #512bd4;
+            }
+
+            h2 {
+                color: #333;
+                margin-top: 30px;
+            }
+
+            p,
+            li {
+                font-size: 18px;
+                line-height: 1.6;
+            }
+
+            .status {
+                margin-top: 30px;
+                padding: 15px;
+                background-color: #e8f5e9;
+                color: #2e7d32;
+                border-radius: 6px;
+                font-weight: bold;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to ASP.NET Core MVC</h1>
+
+        <p>
+            This application demonstrates the basic concepts
+            of HTTP and ASP.NET Core MVC.
+        </p>
+
+        <h2>HTTP Methods</h2>
+
+        <ul>
+            <li>GET - Retrieves data from the server</li>
+            <li>POST - Sends data to the server</li>
+            <li>PUT - Updates existing data</li>
+            <li>DELETE - Removes data from the server</li>
+        </ul>
+
+        <h2>MVC Architecture</h2>
+
+        <ul>
+            <li>
+                <strong>Model:</strong>
+                Manages application data.
+            </li>
+
+            <li>
+                <strong>View:</strong>
+                Displays information to the user.
+            </li>
+
+            <li>
+                <strong>Controller:</strong>
+                Handles requests and controls application flow.
+            </li>
+        </ul>
+
+        <h2>HTTP Request-Response Process</h2>
+
+        <p>
+            The client sends an HTTP request to the server.
+            ASP.NET Core processes the request through the controller,
+            and the server returns an HTTP response containing the
+            requested web page.
+        </p>
+
+        <div class="status">
+            Status: ASP.NET Core MVC application executed successfully.s
+        </div>
+
+    </div>
+
+</body>
+</html>
