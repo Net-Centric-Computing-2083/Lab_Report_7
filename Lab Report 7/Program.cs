@@ -1,29 +1,40 @@
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-builder.Services.AddControllersWithViews();
-
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (!app.Environment.IsDevelopment())
+app.MapGet("/", () =>
 {
-    app.UseExceptionHandler("/Home/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-    app.UseHsts();
-}
+    var html = """
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>.NET Platform Information</title>
+        </head>
+        <body>
 
-app.UseHttpsRedirection();
-app.UseRouting();
+        <h1>Welcome to ASP.NET Core</h1>
 
-app.UseAuthorization();
+        <h2>.NET Platforms</h2>
+        <ul>
+            <li>.NET</li>
+            <li>.NET Framework</li>
+            <li>Mono</li>
+        </ul>
 
-app.MapStaticAssets();
+        <h2>ASP.NET Technologies</h2>
+        <ul>
+            <li>ASP.NET Core</li>
+            <li>ASP.NET MVC</li>
+            <li>ASP.NET Web API</li>
+        </ul>
 
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
-    .WithStaticAssets();
+        <h3>Status: Application executed successfully</h3>
 
+        </body>
+        </html>
+        """;
+
+    return Results.Content(html, "text/html");
+});
 
 app.Run();
